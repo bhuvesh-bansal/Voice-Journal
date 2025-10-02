@@ -1,0 +1,602 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXFileReference section */
+		CFF802192E8E416000C8DC6A /* Pods.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = Pods.xcodeproj; sourceTree = "<group>"; };
+		CFF8021C2E8E416000C8DC6A /* E-Closet.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "E-Closet.xcodeproj"; sourceTree = "<group>"; };
+		CFF8CEA12E8E408800C8DC6A /* Voice Journal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Voice Journal.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CFF8CEA32E8E408800C8DC6A /* Voice Journal */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Voice Journal";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CFF8CE9E2E8E408800C8DC6A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CFF802222E8E416000C8DC6A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CFF802242E8E416000C8DC6A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CFF8CE982E8E408800C8DC6A = {
+			isa = PBXGroup;
+			children = (
+				CFF8CEA32E8E408800C8DC6A /* Voice Journal */,
+				CFF8CEA22E8E408800C8DC6A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CFF8CEA22E8E408800C8DC6A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CFF8CEA12E8E408800C8DC6A /* Voice Journal.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CFF8CEA02E8E408800C8DC6A /* Voice Journal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CFF8CEAC2E8E408900C8DC6A /* Build configuration list for PBXNativeTarget "Voice Journal" */;
+			buildPhases = (
+				CFF8CE9D2E8E408800C8DC6A /* Sources */,
+				CFF8CE9E2E8E408800C8DC6A /* Frameworks */,
+				CFF8CE9F2E8E408800C8DC6A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CFF8CEA32E8E408800C8DC6A /* Voice Journal */,
+			);
+			name = "Voice Journal";
+			packageProductDependencies = (
+			);
+			productName = "Voice Journal";
+			productReference = CFF8CEA12E8E408800C8DC6A /* Voice Journal.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CFF8CE992E8E408800C8DC6A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					CFF8CEA02E8E408800C8DC6A = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = CFF8CE9C2E8E408800C8DC6A /* Build configuration list for PBXProject "Voice Journal" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				de,
+				ar,
+				"zh-Hans",
+				ja,
+				fa,
+				uk,
+				es,
+				it,
+				sk,
+				ms,
+				cs,
+				ko,
+				"zh-Hant",
+				"fa-IR",
+				hu,
+				"da-DK",
+				tr,
+				pl,
+				"pt-BR",
+				vi,
+				ru,
+				fr,
+				fi,
+				id,
+				nl,
+				pt,
+				ro,
+				ca,
+				"lt-LT",
+				"el-GR",
+				"ms-MY",
+				"zh-HK",
+				mt,
+				nb,
+				"ca-ES",
+				"en-GB",
+				da,
+				"es-419",
+				"nn-NO",
+				"fr-CA",
+				"bg-BG",
+				sv,
+				fil,
+				tk,
+				"ro-RO",
+				"et-EE",
+				"lv-LV",
+				"cs-CZ",
+				"sk-SK",
+				"sl-SI",
+				"pl-PL",
+				"pt-PT",
+				hr,
+			);
+			mainGroup = CFF8CE982E8E408800C8DC6A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CFF8CEA22E8E408800C8DC6A /* Products */;
+			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = CFF802222E8E416000C8DC6A /* Products */;
+					ProjectRef = CFF8021C2E8E416000C8DC6A /* E-Closet.xcodeproj */;
+				},
+				{
+					ProductGroup = CFF802242E8E416000C8DC6A /* Products */;
+					ProjectRef = CFF802192E8E416000C8DC6A /* Pods.xcodeproj */;
+				},
+			);
+			projectRoot = "";
+			targets = (
+				CFF8CEA02E8E408800C8DC6A /* Voice Journal */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CFF8CE9F2E8E408800C8DC6A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CFF8CE9D2E8E408800C8DC6A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CFF8CEAA2E8E408900C8DC6A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CFF8CEAB2E8E408900C8DC6A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CFF8CEAD2E8E408900C8DC6A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/Socket.IO-Client-Swift",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/RealmSwift",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseCrashlytics",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseFirestore",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseFirestoreInternal",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/RecaptchaInterop",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/XCFrameworkIntermediates/imglyKit",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/gRPC-C++",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseStorage",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/GoogleUtilities",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQKeyboardReturnManager",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/Realm",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/gRPC-Core",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/PromisesObjC",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/GoogleDataTransport",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/Starscream",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/leveldb-library",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQKeyboardToolbarManager",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/StripePayments",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseCoreInternal",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/GTMSessionFetcher",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/XCFrameworkIntermediates/FirebaseAnalytics/Default",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseAuthInterop",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseMessaging",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/StripeApplePay",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/StripePaymentsUI",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseAuth",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQKeyboardToolbar",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/StripeCore",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/CropViewController",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseCoreExtension",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseAppCheckInterop",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/Stripe",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/SwiftyJSON",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQKeyboardNotification",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/XCFrameworkIntermediates/GoogleAdsOnDeviceConversion",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/Alamofire",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQTextInputViewNotification",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/GrowingTextView",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQKeyboardManagerSwift",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/XCFrameworkIntermediates/GoogleAppMeasurement/Core",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseRemoteConfigInterop",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseSessions",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/BoringSSL-GRPC",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/abseil",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/StripePaymentSheet",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseInstallations",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/XCFrameworkIntermediates/PhotoEditorSDK",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/PromisesSwift",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseCore",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQTextView",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseSharedSwift",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQKeyboardCore",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/XCFrameworkIntermediates/GoogleAppMeasurement/IdentitySupport",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/StripeUICore",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/nanopb",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Moment needs access to your microphone to record your voice journal entries.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Moment uses speech recognition to transcribe your voice recordings into text for your journal entries.";
+				INFOPLIST_KEY_UIBackgroundModes = "audio";
+				INFOPLIST_KEY_CFBundleDisplayName = "Moment";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs access to your microphone to record voice journal entries and transcribe them to text.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "This app uses speech recognition to convert your voice recordings into text for your journal entries.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.bhuvesh.Voice-Journal";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CFF8CEAE2E8E408900C8DC6A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/Socket.IO-Client-Swift",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/RealmSwift",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseCrashlytics",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseFirestore",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseFirestoreInternal",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/RecaptchaInterop",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/XCFrameworkIntermediates/imglyKit",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/gRPC-C++",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseStorage",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/GoogleUtilities",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQKeyboardReturnManager",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/Realm",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/gRPC-Core",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/PromisesObjC",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/GoogleDataTransport",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/Starscream",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/leveldb-library",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQKeyboardToolbarManager",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/StripePayments",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseCoreInternal",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/GTMSessionFetcher",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/XCFrameworkIntermediates/FirebaseAnalytics/Default",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseAuthInterop",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseMessaging",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/StripeApplePay",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/StripePaymentsUI",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseAuth",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQKeyboardToolbar",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/StripeCore",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/CropViewController",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseCoreExtension",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseAppCheckInterop",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/Stripe",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/SwiftyJSON",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQKeyboardNotification",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/XCFrameworkIntermediates/GoogleAdsOnDeviceConversion",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/Alamofire",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQTextInputViewNotification",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/GrowingTextView",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQKeyboardManagerSwift",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/XCFrameworkIntermediates/GoogleAppMeasurement/Core",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseRemoteConfigInterop",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseSessions",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/BoringSSL-GRPC",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/abseil",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/StripePaymentSheet",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseInstallations",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/XCFrameworkIntermediates/PhotoEditorSDK",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/PromisesSwift",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseCore",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQTextView",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/FirebaseSharedSwift",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/IQKeyboardCore",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/XCFrameworkIntermediates/GoogleAppMeasurement/IdentitySupport",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/StripeUICore",
+					"$(PROJECT_DIR)/Voice\\ Journal/E-Closet-iOS/build/Build/Products/Debug-iphonesimulator/nanopb",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Moment needs access to your microphone to record your voice journal entries.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Moment uses speech recognition to transcribe your voice recordings into text for your journal entries.";
+				INFOPLIST_KEY_UIBackgroundModes = "audio";
+				INFOPLIST_KEY_CFBundleDisplayName = "Moment";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs access to your microphone to record voice journal entries and transcribe them to text.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "This app uses speech recognition to convert your voice recordings into text for your journal entries.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.bhuvesh.Voice-Journal";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CFF8CE9C2E8E408800C8DC6A /* Build configuration list for PBXProject "Voice Journal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFF8CEAA2E8E408900C8DC6A /* Debug */,
+				CFF8CEAB2E8E408900C8DC6A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CFF8CEAC2E8E408900C8DC6A /* Build configuration list for PBXNativeTarget "Voice Journal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFF8CEAD2E8E408900C8DC6A /* Debug */,
+				CFF8CEAE2E8E408900C8DC6A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CFF8CE992E8E408800C8DC6A /* Project object */;
+}
